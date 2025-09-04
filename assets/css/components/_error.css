@@ -1,0 +1,15 @@
+.error-container {
+    background-color: #fef2f2;
+    color: var(--color-expense);
+    border: 1px solid var(--color-expense);
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border-radius: 5px;
+    display: none;
+}
+
+.error-container p {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}

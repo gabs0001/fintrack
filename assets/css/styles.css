@@ -1,0 +1,15 @@
+/* estilos globais */
+@import url('./base/_globals.css');
+
+/* componentes */
+@import url('./components/_header.css');
+@import url('./components/_summary.css');
+@import url('./components/_error.css');
+@import url('./components/_form.css');
+@import url('./components/_list.css');
+
+.app-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1rem;
+}

@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Cores */
+    --color-primary: #1e3a8a;
+    --color-secondary: #f3f4f6;
+    --color-text-dark: #333333;
+    --color-text-light: #F4F7F9;
+    --color-white: #FFFFFF;
+    --color-accent: #3b82f6;
+    --color-body-text: #1f2937;
+    --color-income: #10b981;
+    --color-expense: #ef4444;
+    
+    /* Fontes */
+    --font-family-primary: 'Poppins', sans-serif;
+    
+    /* Sombras */
+    --box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+body {
+    background-color: var(--color-secondary);
+    font-family: var(--font-family-primary);
+    color: var(--color-body-text);
+    line-height: 1.6;
+    font-size: 1.6rem;
+}
+
+h1, h2, h3 {
+    color: var(--color-text-dark);
+}
+
+input, select {
+    font-size: 1.3rem;
+}
